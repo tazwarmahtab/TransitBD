@@ -1,0 +1,324 @@
+/* src/Auth/Auth.css - Common styles for Login and Signup pages, and Account Setup */
+
+.auth-page-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background-color: #FFFFFF; 
+  color: #0D1B2A; 
+  padding: 20px;
+}
+
+.auth-form-container {
+  background-color: #FFFFFF; 
+  padding: 20px 30px; 
+  border-radius: 10px;
+  width: 100%;
+  max-width: 380px; 
+  text-align: center;
+}
+
+.auth-logo-placeholder { 
+  font-weight: 900; 
+  font-size: 72px; 
+  color: #0D1B2A; 
+  margin-bottom: 25px;
+  line-height: 1;
+}
+
+.auth-form-container h2 { 
+  font-weight: 800; 
+  font-size: 26px; 
+  color: #0D1B2A;
+  margin-bottom: 8px;
+}
+
+.auth-subtitle { 
+  font-size: 16px;
+  color: #777F8A; 
+  margin-bottom: 35px; 
+  font-weight: 600; 
+}
+
+.auth-form .form-group {
+  margin-bottom: 20px;
+  position: relative; 
+  text-align: left; 
+}
+
+.auth-form .form-group label { 
+    display: block; 
+    font-size: 14px;
+    color: #33373D;
+    margin-bottom: 8px;
+    font-weight: 700; 
+}
+
+/* Inputs without icons (default style for text, email, password, date, tel in Account Setup Step 2) */
+.auth-form input:not(.input-with-icon),
+.auth-form select:not(.input-with-icon-select) {
+   padding: 16px 18px; /* Standard padding when no icon is inside */
+}
+
+/* Inputs with icons (used in Login/Signup and potentially Account Setup Step 2) */
+.auth-form input.input-with-icon,
+.auth-form select.input-with-icon-select {
+    padding-left: 50px !important; 
+}
+
+
+.auth-form input[type="email"],
+.auth-form input[type="password"],
+.auth-form input[type="text"],
+.auth-form input[type="date"],
+.auth-form input[type="tel"] 
+{
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid #DDE2E8; 
+  background-color: #F7F8F9; 
+  color: #0D1B2A;
+  font-size: 16px;
+  box-sizing: border-box;
+  font-weight: 600; 
+}
+
+.auth-form select {
+    width: 100%;
+    padding: 16px 18px;
+    border-radius: 8px;
+    border: 1px solid #DDE2E8;
+    background-color: #F7F8F9;
+    color: #0D1B2A;
+    font-size: 16px;
+    box-sizing: border-box;
+    appearance: none; 
+    font-weight: 600; 
+    background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20width%3D%2220%22%20height%3D%2220%22%20viewBox%3D%220%200%2020%2020%22%20fill%3D%22none%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20d%3D%22M5%207.5L10%2012.5L15%207.5%22%20stroke%3D%22%23777F8A%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E');
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    padding-right: 40px; 
+}
+
+.auth-form input::placeholder {
+  color: #A0A7B0; 
+  font-weight: 600; 
+}
+
+.forgot-password-link-container {
+  text-align: right;
+  margin-bottom: 25px;
+  margin-top: -10px; 
+}
+
+.forgot-password-link {
+  color: #007AFF; 
+  font-size: 14px;
+  font-weight: 700; 
+  text-decoration: none;
+}
+
+.auth-feedback-message {
+  text-align: center;
+  margin-bottom: 15px; 
+  font-size: 14px;
+  padding: 8px;
+  border-radius: 4px;
+  font-weight: 600; 
+}
+
+.error-message { 
+  color: #FF3B30;  
+  background-color: rgba(255, 59, 48, 0.1);
+  border: 1px solid rgba(255, 59, 48, 0.2);
+}
+.loading-message { 
+  color: #777F8A; 
+}
+
+.auth-button { 
+  width: 100%;
+  padding: 18px; 
+  border-radius: 28px; 
+  border: none;
+  background-color: #0D1B2A; 
+  color: white;
+  font-size: 16px;
+  font-weight: 700; 
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 15px; 
+}
+.auth-button:disabled {
+  background-color: #A0A7B0; 
+  cursor: not-allowed;
+}
+
+.social-login-divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 30px 0;
+  color: #A0A7B0; 
+  font-size: 14px;
+  font-weight: 600; 
+}
+
+.divider-line {
+  flex-grow: 1;
+  height: 1px;
+  background-color: #DDE2E8; 
+}
+
+.divider-text {
+  padding: 0 15px;
+}
+
+.social-login-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px; 
+  margin-bottom: 30px;
+}
+
+.social-button { 
+  width: 56px; 
+  height: 56px;
+  border-radius: 50%; 
+  border: 1px solid #DDE2E8; 
+  background-color: #FFFFFF;
+  color: #0D1B2A; 
+  font-size: 24px; 
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.auth-alternate-link {
+  text-align: center;
+  font-size: 16px;
+  color: #777F8A;
+  font-weight: 600; 
+}
+
+.auth-alternate-link .link-text {
+  color: #007AFF; 
+  font-weight: 700; 
+  text-decoration: none;
+}
+
+/* Styles for Account Setup Steps */
+.account-setup-page .auth-form-container {
+    /* Adjust padding or max-width if different from default auth forms */
+}
+.account-setup-page .auth-subtitle {
+    margin-bottom: 25px;
+}
+
+.language-options-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.language-option-button {
+    width: 100%;
+    padding: 16px;
+    border-radius: 8px;
+    border: 1px solid #DDE2E8;
+    background-color: #F7F8F9;
+    color: #0D1B2A;
+    font-size: 16px;
+    font-weight: 700; 
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.language-option-button.active {
+    background-color: #0D1B2A;
+    color: #FFFFFF;
+    border-color: #0D1B2A;
+    font-weight: 700;
+}
+
+.language-option-button:hover:not(.active) {
+    background-color: #e9ecef;
+    border-color: #ced4da;
+}
+
+.profile-info-form .form-group label {
+    display: block; 
+}
+
+/* Ensure input padding is correct for Account Setup Step 2 where icons are not inside */
+.account-setup-page .profile-info-form input,
+.account-setup-page .profile-info-form select {
+     padding: 16px 18px;
+     padding-left: 18px !important; /* Override potential input-with-icon padding-left */
+}
+
+.account-setup-page .profile-info-form select {
+    padding-right: 40px; /* Keep space for dropdown arrow */
+}
+
+
+.welcome-screen .auth-form-container {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.welcome-avatar-container {
+    position: relative;
+    width: 150px; 
+    height: 150px;
+    margin: 0 auto 25px auto;
+}
+
+.welcome-avatar-large {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 4px solid #FFFFFF;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    position: relative;
+    z-index: 5;
+    display: block; 
+    margin: 0 auto; 
+}
+
+.welcome-star {
+    position: absolute;
+    color: #FFD700; 
+    opacity: 0;
+    animation: fadeInShine 1.5s forwards;
+}
+
+@keyframes fadeInShine {
+    0% { opacity: 0; transform: scale(0.5); }
+    50% { opacity: 1; transform: scale(1.2); }
+    100% { opacity: 0.8; transform: scale(1); }
+}
+
+.welcome-screen .welcome-title {
+    font-size: 28px; 
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.welcome-screen .welcome-subtitle {
+    font-size: 16px;
+    color: #777F8A;
+    font-weight: 600;
+    line-height: 1.5;
+    max-width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+}

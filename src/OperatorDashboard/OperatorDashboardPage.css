@@ -1,0 +1,228 @@
+/* styles for OperatorDashboardPage */
+
+.operator-dashboard-page {
+  background-color: #1e1e1e; /* Dark background */
+  color: #ffffff; /* White text */
+  min-height: 100vh;
+  padding: 20px;
+  font-family: 'Inter', sans-serif; /* Using a common font, adjust if needed */
+  padding-bottom: 80px; /* Add padding at the bottom for navbar */
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #3a3a3a; /* Separator line */
+}
+
+.dashboard-header h2 {
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.header-dropdowns select {
+  background-color: #2a2a2a;
+  color: #ffffff;
+  border: 1px solid #3a3a3a;
+  border-radius: 5px;
+  padding: 8px;
+  margin-left: 10px;
+  font-size: 14px;
+}
+
+.dashboard-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr; /* Two columns, left for map/controls, right for stats/routes */
+  gap: 20px;
+}
+
+.left-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.live-map-section {
+  background-color: #2a2a2a; /* Darker card background */
+  border-radius: 10px;
+  padding: 15px;
+  height: 400px; /* Placeholder height for map */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  color: #cccccc; /* Placeholder text color */
+  position: relative; /* Needed for positioning inner elements */
+  overflow: hidden; /* Hide overflowing placeholder icons */
+}
+
+/* Basic styling for placeholder icons on map */
+.live-map-section div[style*="position: absolute"] {
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    font-weight: bold;
+    color: #1e1e1e;
+    border: 2px solid #1e1e1e;
+}
+
+.map-controls {
+  display: flex;
+  gap: 10px;
+  /* Adjust alignment and spacing as per Figma */
+}
+
+.map-controls button {
+  background-color: #007bff; /* Example button color */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.map-controls button:hover {
+  background-color: #0056b3;
+}
+
+.right-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.stats-card,
+.routes-card,
+.metrics-card {
+  background-color: #2a2a2a; /* Darker card background */
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* Card shadow */
+}
+
+.stats-card h3,
+.routes-card h3,
+.metrics-card h3 {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 0;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #3a3a3a;
+  padding-bottom: 10px;
+}
+
+.stats-list,
+.routes-list,
+.metrics-content {
+  font-size: 14px;
+}
+
+.stats-item,
+.route-item {
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #3a3a3a; /* Separator */
+  display: flex; /* Use flexbox for alignment */
+  justify-content: space-between; /* Space between label and value */
+  align-items: center;
+}
+
+.stats-item:last-child,
+.route-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.stats-item strong {
+  color: #cccccc; /* Lighter color for labels */
+  font-weight: normal; /* Adjust weight as per Figma */
+}
+
+.route-item strong {
+   color: #ffffff; /* White color for route number */
+   font-weight: bold;
+}
+
+.status-on-time {
+  color: #4CAF50; /* Green for On Time */
+}
+
+.status-delay {
+  color: #FF9800; /* Orange for Delay */
+}
+
+.status-completed {
+  color: #9e9e9e; /* Gray for Completed */
+}
+
+.routes-list table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.routes-list th,
+.routes-list td {
+    padding: 8px;
+    text-align: left;
+     font-size: 14px; /* Adjust font size */
+}
+
+.routes-list th {
+    border-bottom: 1px solid #3a3a3a;
+    font-weight: bold;
+    color: #cccccc; /* Header text color */
+}
+
+.routes-list td {
+    border-bottom: 1px solid #3a3a3a;
+    color: #ffffff;
+}
+
+.routes-list tr:last-child td {
+    border-bottom: none;
+}
+
+.metrics-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Two columns for alerts and delays */
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.metrics-card .metrics-content {
+    /* Styles for content within metrics cards */
+}
+
+.metrics-card .metrics-content > div {
+    margin-bottom: 5px;
+}
+
+/* Adjust styles for the Incident Report Area */
+.stats-card p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #cccccc;
+}
+
+.stats-card p strong {
+     color: #ffffff;
+}
+
+/* Specific style for the 'Ahead of schedule' text color */
+.stats-card p:last-child {
+   color: #4CAF50; /* Green */
+}
+
+
+/* Add more specific styles based on Figma details as needed */

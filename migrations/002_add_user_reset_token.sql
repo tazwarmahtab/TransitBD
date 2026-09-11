@@ -1,0 +1,10 @@
+-- Add new columns to users table
+ALTER TABLE IF EXISTS users
+  ADD COLUMN IF NOT EXISTS reset_token TEXT,
+  ADD COLUMN IF NOT EXISTS reset_token_expiry TIMESTAMP,
+  ADD COLUMN IF NOT EXISTS last_login TIMESTAMP,
+  ADD COLUMN IF NOT EXISTS profile_picture TEXT,
+  ADD COLUMN IF NOT EXISTS stripe_customer_id TEXT,
+  ADD COLUMN IF NOT EXISTS stripe_subscription_id TEXT,
+  ADD COLUMN IF NOT EXISTS created_at TIMESTAMP DEFAULT NOW() NOT NULL,
+  ADD COLUMN IF NOT EXISTS updated_at TIMESTAMP;

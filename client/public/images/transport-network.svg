@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="300" height="180" viewBox="0 0 300 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g opacity="0.9">
+    <!-- Background grid -->
+    <path d="M0 90H300" stroke="currentColor" stroke-width="1" stroke-opacity="0.1" />
+    <path d="M150 0V180" stroke="currentColor" stroke-width="1" stroke-opacity="0.1" />
+    
+    <!-- Transit network -->
+    <path d="M20 140C50 140 60 40 150 40C240 40 250 140 280 140" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+    
+    <!-- Station points -->
+    <circle cx="20" cy="140" r="6" fill="currentColor" />
+    <circle cx="80" cy="90" r="6" fill="currentColor" />
+    <circle cx="150" cy="40" r="6" fill="currentColor" />
+    <circle cx="220" cy="90" r="6" fill="currentColor" />
+    <circle cx="280" cy="140" r="6" fill="currentColor" />
+    
+    <!-- Vehicles -->
+    <!-- Bus -->
+    <rect x="70" y="83" width="20" height="10" rx="2" fill="currentColor" />
+    <circle cx="75" cy="93" r="2" fill="currentColor" opacity="0.5" />
+    <circle cx="85" cy="93" r="2" fill="currentColor" opacity="0.5" />
+    
+    <!-- Train -->
+    <rect x="140" y="30" width="20" height="8" rx="2" fill="currentColor" />
+    <circle cx="145" cy="38" r="2" fill="currentColor" opacity="0.5" />
+    <circle cx="155" cy="38" r="2" fill="currentColor" opacity="0.5" />
+    
+    <!-- Car -->
+    <rect x="215" y="85" width="12" height="8" rx="2" fill="currentColor" />
+    <circle cx="218" cy="93" r="1.5" fill="currentColor" opacity="0.5" />
+    <circle cx="224" cy="93" r="1.5" fill="currentColor" opacity="0.5" />
+    
+    <!-- User location -->
+    <circle cx="150" cy="90" r="8" fill="currentColor" opacity="0.2" />
+    <circle cx="150" cy="90" r="4" fill="currentColor" />
+    
+    <!-- Route lines -->
+    <path d="M150 90L80 90" stroke="currentColor" stroke-width="2" stroke-dasharray="4 2" />
+    <path d="M150 90L150 40" stroke="currentColor" stroke-width="2" stroke-dasharray="4 2" />
+    <path d="M150 90L220 90" stroke="currentColor" stroke-width="2" stroke-dasharray="4 2" />
+  </g>
+</svg>

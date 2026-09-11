@@ -1,0 +1,266 @@
+.trips,
+.trips * {
+  box-sizing: border-box;
+}
+.trips {
+  background: rgba(0, 0, 0, 0);
+  width: 307px;
+  height: 699px;
+  position: relative;
+}
+.trips .frame-512426 {
+  width: 362px;
+  height: 364px;
+  position: absolute;
+  left: -27px;
+  top: 227px;
+}
+.trips .groups {
+  background: rgba(0, 0, 0, 0);
+  width: 362px;
+  height: 154px;
+  position: absolute;
+  right: 0px;
+  bottom: 210px;
+}
+.trips .view-details {
+  color: #537e93;
+  text-align: left;
+  font-family: "Inter-Light", sans-serif;
+  font-size: 12.199999809265137px;
+  font-weight: 300;
+  position: absolute;
+  right: 268px;
+  bottom: 16px;
+  width: 74px;
+  height: 17px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.trips .button {
+  background: rgba(0, 0, 0, 0);
+  width: 46px;
+  height: 30px;
+  position: absolute;
+  right: 3px;
+  bottom: 61px;
+}
+.trips .background {
+  width: 44px;
+  height: 27px;
+  position: absolute;
+  right: 0px;
+  bottom: 1px;
+  object-fit: cover;
+}
+.trips ._1-26 {
+  color: #8a6d11;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 14.399999618530273px;
+  font-weight: 400;
+  position: absolute;
+  right: 8px;
+  bottom: 6px;
+  width: 29px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.trips .banani-is-faring {
+  color: #71797d;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 14.5px;
+  font-weight: 400;
+  position: absolute;
+  right: 207px;
+  bottom: 50px;
+  width: 134px;
+  height: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.trips ._10-30-am {
+  color: #b0b1b2;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 21.600000381469727px;
+  font-weight: 400;
+  position: absolute;
+  right: 248px;
+  bottom: 81px;
+  width: 93px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.trips .apr-4-6 {
+  color: #96999b;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 13.300000190734863px;
+  font-weight: 400;
+  position: absolute;
+  right: 0px;
+  bottom: 114px;
+  width: 48px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.trips .upcoming {
+  color: #4188a5;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 16.5px;
+  font-weight: 400;
+  position: absolute;
+  right: 261px;
+  bottom: 112px;
+  width: 81px;
+  height: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.trips .groups2 {
+  background: rgba(0, 0, 0, 0);
+  width: 362px;
+  height: 154px;
+  position: absolute;
+  right: 0px;
+  bottom: 0px;
+}
+.trips .banani-is-faring2 {
+  color: #71797d;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 14.5px;
+  font-weight: 400;
+  position: absolute;
+  right: 192px;
+  bottom: 50px;
+  width: 149px;
+  height: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.trips ._10-30-am2 {
+  color: #b0b1b2;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 21.600000381469727px;
+  font-weight: 400;
+  position: absolute;
+  right: 238px;
+  bottom: 81px;
+  width: 103px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.trips .groups3 {
+  background: rgba(0, 0, 0, 0);
+  width: 263px;
+  height: 34px;
+  position: absolute;
+  right: 63px;
+  bottom: 485px;
+}
+.trips .unconing {
+  color: #71787b;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 12.699999809265137px;
+  font-weight: 400;
+  position: absolute;
+  right: 108px;
+  bottom: 9px;
+  width: 63px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.trips ._10-30-am3 {
+  color: #98999b;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 14.5px;
+  font-weight: 400;
+  position: absolute;
+  right: 191px;
+  bottom: 9px;
+  width: 62px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.trips .image {
+  width: 11px;
+  height: 8px;
+  position: absolute;
+  right: 237px;
+  bottom: 551px;
+  object-fit: cover;
+}
+.trips .image2 {
+  width: 11px;
+  height: 8px;
+  position: absolute;
+  right: 237px;
+  bottom: 286px;
+  object-fit: cover;
+}
+.trips .april-25 {
+  color: #9b9c9e;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 13.899999618530273px;
+  font-weight: 400;
+  position: absolute;
+  right: 254px;
+  bottom: 546px;
+  width: 53px;
+  height: 19px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.trips .april-27 {
+  color: #9b9c9e;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 13.899999618530273px;
+  font-weight: 400;
+  position: absolute;
+  right: 254px;
+  bottom: 281px;
+  width: 53px;
+  height: 19px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.trips .april-26 {
+  color: #9b9c9e;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 13.899999618530273px;
+  font-weight: 400;
+  position: absolute;
+  right: -23px;
+  bottom: 546px;
+  width: 67px;
+  height: 19px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}

@@ -1,0 +1,166 @@
+/* src/HomePage/HomePage.css - Styles for full-screen map and floating UI */
+
+.home-page {
+  height: 100vh; 
+  width: 100vw;
+  position: relative; /* Crucial for positioning floating elements */
+  overflow: hidden; /* Prevent scrollbars from content that might slightly exceed */
+  /* font-family is inherited */
+}
+
+.home-map-background-placeholder {
+  position: fixed; /* Fixed to viewport, covers everything */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #b0d8ff; /* Light blue, placeholder for actual map */
+  background-image: url('/map-placeholder.png'); /* Replace with actual map tile or remove */
+  background-size: cover;
+  background-position: center;
+  z-index: 1; /* Base layer, behind all floating UI */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Container for all UI elements that float above the map, except Nav Bar & Nearby Transit Btn */
+.home-floating-ui-container {
+    position: absolute; /* Relative to .home-page */
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10; 
+    padding: 0 15px; 
+    /* This container will not scroll; its content might if it overflows */
+}
+
+/* Header Section */
+.home-header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0; /* Vertical padding, horizontal from parent .home-floating-ui-container */
+  /* background-color: rgba(255, 255, 255, 0.8); Optional */
+  /* backdrop-filter: blur(5px); Optional */
+  height: 60px; 
+}
+
+.home-title-transitbd {
+  font-size: 26px; 
+  font-weight: 800; 
+  color: #0D1B2A;
+  margin: 0;
+}
+
+.home-profile-link img.home-profile-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid white; 
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* Search Bar Section */
+.home-search-bar-container {
+  display: flex;
+  align-items: center;
+  background-color: #FFFFFF; 
+  border-radius: 28px; 
+  padding: 10px 15px;
+  margin: 10px 0 15px 0; 
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.15);
+}
+
+.home-search-bar-container .search-icon-magnifier {
+  color: #777F8A;
+  font-size: 20px;
+  margin-right: 10px;
+}
+
+.home-search-input {
+  flex-grow: 1;
+  border: none;
+  background-color: transparent;
+  font-size: 15px;
+  color: #0D1B2A;
+  font-weight: 600; 
+  outline: none;
+}
+.home-search-input::placeholder {
+  color: #A0A7B0;
+  font-weight: 600;
+}
+
+.home-voice-search-button {
+  background: none;
+  border: none;
+  color: #777F8A;
+  font-size: 22px;
+  padding: 5px;
+  margin-left: 8px;
+  cursor: pointer;
+}
+
+/* Transport Type Selector */
+.home-transport-selector-container {
+  display: flex;
+  justify-content: space-around;
+  padding: 0 0 15px 0; 
+  gap: 10px; 
+}
+
+.home-transport-type-button {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 0.9); 
+  border: 1px solid rgba(0,0,0,0.05);
+  border-radius: 12px; 
+  padding: 8px;
+  width: 55px; 
+  height: 55px; 
+  cursor: pointer;
+  color: #0D1B2A;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+}
+.home-transport-type-button:hover, .home-transport-type-button.active {
+    background-color: #0D1B2A; 
+    color: #FFFFFF;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.2);
+}
+.home-transport-type-button .transport-icon-placeholder {
+  font-size: 22px; 
+  font-weight: 700;
+}
+
+/* "Nearby Transit" Button - Floating at the bottom */
+.home-nearby-transit-button-floating {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #0D1B2A; 
+  color: #FFFFFF;
+  padding: 15px 20px;
+  border-radius: 12px; 
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 700; 
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+  position: fixed; 
+  bottom: 80px;  /* Above main Nav Bar (approx 65px + 15px margin) */
+  left: 20px;
+  right: 20px;
+  max-width: 380px; 
+  margin-left: auto; 
+  margin-right: auto; 
+  z-index: 20; 
+}
+
+.home-nearby-transit-button-floating .arrow-icon {
+  font-size: 20px;
+  font-weight: 700; 
+}

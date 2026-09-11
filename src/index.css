@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+  font-family: 'Darker Grotesque', sans-serif;
+  line-height: 1.4;
+  font-weight: 600; 
+
+  color-scheme: light;
+  color: #0D1B2A;    
+  background-color: #FFFFFF; 
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html, body {
+  height: 100%; /* Ensure html and body take full height */
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; /* Prevent horizontal scroll on body */
+}
+
+body {
+  min-width: 320px;
+  background-color: #FFFFFF;
+}
+
+body, input, select, textarea, button, p, div, span, li, a, label {
+    font-family: inherit; 
+}
+
+a {
+  font-weight: 700; 
+  color: #007AFF; 
+  text-decoration: none;
+}
+
+a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #0D1B2A;
+  margin-top: 0;
+  margin-bottom: 0.5em; 
+  font-weight: 800; 
+}
+
+h1 { font-size: 2.25em; line-height: 1.1; }
+h2 { font-size: 1.8em; line-height: 1.1; } 
+h3 { font-size: 1.5em; line-height: 1.2; }
+
+button {
+  border-radius: 25px; 
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 700; 
+  background-color: #0D1B2A; 
+  color: #FFFFFF;
+  cursor: pointer;
+  transition: background-color 0.25s, border-color 0.25s;
+}
+
+button:hover {
+  background-color: #0056b3; 
+  border-color: #0056b3;
+}
+
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}

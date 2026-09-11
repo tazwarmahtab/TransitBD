@@ -1,0 +1,892 @@
+.wallet-page,
+.wallet-page * {
+  box-sizing: border-box;
+}
+.wallet-page {
+  background: #ffffff;
+  border-radius: 20px;
+  height: 932px;
+  position: relative;
+  overflow-y: auto;
+}
+.wallet-page .group-33938 {
+  position: absolute;
+  inset: 0;
+}
+.wallet-page .group-33876 {
+  width: 61px;
+  height: 61px;
+  position: static;
+}
+.wallet-page .group-33873 {
+  width: 61px;
+  height: 61px;
+  position: static;
+}
+.wallet-page .ellipse-579 {
+  background: #d9d9d9;
+  border-radius: 50%;
+  border-style: solid;
+  border-color: #ffffff;
+  border-width: 3px;
+  width: 59.76px;
+  height: 59.76px;
+  position: absolute;
+  left: 344.62px;
+  top: 49.93px;
+}
+.wallet-page .ellipse-36 {
+  border-radius: 50%;
+  border-style: solid;
+  border-color: #ffffff;
+  border-width: 3px;
+  width: 61px;
+  height: 61px;
+  position: absolute;
+  left: 344px;
+  top: 49px;
+  object-fit: cover;
+}
+.wallet-page .wallet {
+  color: #000000;
+  text-align: center;
+  font-family: "DarkerGrotesque-Bold", sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  position: absolute;
+  left: 28px;
+  top: 57px;
+  width: 107px;
+  height: 44px;
+}
+.wallet-page .krfi-harlre-r {
+  color: #ebebeb;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 13.100000381469727px;
+  font-weight: 400;
+  position: absolute;
+  right: 31.33px;
+  bottom: 457px;
+  width: 74px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.wallet-page .background {
+  background: #18191a;
+  border-radius: 25.5px;
+  border-style: solid;
+  border-color: #1f2633;
+  border-width: 1px;
+  width: 418px;
+  height: 94px;
+  position: absolute;
+  right: 5px;
+  bottom: 195px;
+  box-shadow: 0px 10px 10px 0px rgba(0, 0, 0, 0.25);
+}
+.wallet-page .background2 {
+  background: #18191a;
+  border-radius: 25.5px;
+  border-style: solid;
+  border-color: #1f2633;
+  border-width: 1px;
+  width: 418px;
+  height: 94px;
+  position: absolute;
+  right: 5px;
+  bottom: 95px;
+  box-shadow: 0px 10px 10px 0px rgba(0, 0, 0, 0.25);
+}
+.wallet-page .temp-image-t-4-mqo-y-1 {
+  width: 84px;
+  height: 84px;
+  position: absolute;
+  left: 18px;
+  top: 748px;
+  object-fit: cover;
+  aspect-ratio: 1;
+}
+.wallet-page .background3 {
+  background: #18191a;
+  border-radius: 25.5px;
+  border-style: solid;
+  border-color: #1f2633;
+  border-width: 1px;
+  width: 418px;
+  height: 94px;
+  position: absolute;
+  right: 5px;
+  bottom: 296px;
+  box-shadow: 0px 10px 10px 0px rgba(0, 0, 0, 0.25);
+}
+.wallet-page .payment-methods {
+  color: #6e7578;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 14.100000381469727px;
+  font-weight: 400;
+  position: absolute;
+  right: 287px;
+  bottom: 402px;
+  width: 123px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.wallet-page .b-kash {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Light", sans-serif;
+  font-size: 15px;
+  font-weight: 300;
+  position: absolute;
+  right: 274px;
+  bottom: 334px;
+  width: 47px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.wallet-page .nagad {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  right: 271px;
+  bottom: 235px;
+  width: 50px;
+  height: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.wallet-page .nagad2 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  right: 271px;
+  bottom: 135px;
+  width: 50px;
+  height: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.wallet-page .add-money {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  right: -101px;
+  bottom: 444px;
+  width: 58px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.wallet-page .group-34040 {
+  position: absolute;
+  inset: 0;
+}
+.wallet-page .background4 {
+  background: #18191a;
+  border-radius: 25.5px;
+  border-style: solid;
+  border-color: #1f2633;
+  border-width: 1px;
+  width: 137px;
+  height: 133px;
+  position: absolute;
+  right: 287px;
+  bottom: 431px;
+  box-shadow: 0px 10px 10px 0px rgba(0, 0, 0, 0.25);
+}
+.wallet-page .add-money2 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  right: 323px;
+  bottom: 459px;
+  width: 58px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.wallet-page .add-money3 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 48px;
+  font-weight: 400;
+  position: absolute;
+  right: 340px;
+  bottom: 499px;
+  width: 30px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.wallet-page .add-money4 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 48px;
+  font-weight: 400;
+  position: absolute;
+  right: -84px;
+  bottom: 484px;
+  width: 30px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.wallet-page .group-34041 {
+  position: absolute;
+  inset: 0;
+}
+.wallet-page .background5 {
+  background: #18191a;
+  border-radius: 25.5px;
+  border-style: solid;
+  border-color: #1f2633;
+  border-width: 1px;
+  width: 137px;
+  height: 133px;
+  position: absolute;
+  right: 146px;
+  bottom: 431px;
+  box-shadow: 0px 10px 10px 0px rgba(0, 0, 0, 0.25);
+}
+.wallet-page .history {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 48px;
+  letter-spacing: -0.88em;
+  font-weight: 400;
+  position: absolute;
+  right: 195px;
+  bottom: 499px;
+  width: 9px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.wallet-page .history2 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 48px;
+  letter-spacing: -0.88em;
+  font-weight: 400;
+  position: absolute;
+  right: 195px;
+  bottom: 489px;
+  width: 9px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.wallet-page .history3 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 48px;
+  letter-spacing: -0.88em;
+  font-weight: 400;
+  position: absolute;
+  right: 195px;
+  bottom: 509px;
+  width: 9px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.wallet-page .history4 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  right: 183px;
+  bottom: 457px;
+  width: 56px;
+  height: 31px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.wallet-page .group-34042 {
+  position: absolute;
+  inset: 0;
+}
+.wallet-page .background6 {
+  background: #18191a;
+  border-radius: 25.5px;
+  border-style: solid;
+  border-color: #1f2633;
+  border-width: 1px;
+  width: 137px;
+  height: 133px;
+  position: absolute;
+  right: 5px;
+  bottom: 431px;
+  box-shadow: 0px 10px 10px 0px rgba(0, 0, 0, 0.25);
+}
+.wallet-page .manage-card {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Light", sans-serif;
+  font-size: 15px;
+  font-weight: 300;
+  position: absolute;
+  right: 25px;
+  bottom: 459px;
+  width: 96px;
+  height: 27px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.wallet-page .image {
+  width: 38px;
+  height: 27px;
+  position: absolute;
+  right: 55px;
+  bottom: 505px;
+  object-fit: cover;
+}
+.wallet-page .group-34048 {
+  position: absolute;
+  inset: 0;
+}
+.wallet-page .temp-imageljc-9-r-g {
+  border-radius: 20px;
+  width: 239px;
+  height: 387px;
+  position: absolute;
+  left: 408px;
+  top: 121px;
+  box-shadow: 0px 10px 10px 0px rgba(0, 0, 0, 0.25);
+  transform-origin: 0 0;
+  transform: rotate(90deg) scale(1, 1);
+  object-fit: cover;
+  aspect-ratio: 239/387;
+}
+.wallet-page .t-2-500-00 {
+  color: #c8ced5;
+  text-align: left;
+  font-family: "Inter-Medium", sans-serif;
+  font-size: 24.700000762939453px;
+  font-weight: 500;
+  position: absolute;
+  right: 3px;
+  bottom: 609px;
+  width: 118px;
+  height: 29px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.wallet-page .image2 {
+  width: 20px;
+  height: 28px;
+  position: absolute;
+  right: 45px;
+  bottom: 751px;
+  object-fit: cover;
+}
+.wallet-page .transit-bd-card {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 20.700000762939453px;
+  font-weight: 400;
+  position: absolute;
+  right: 231px;
+  bottom: 753px;
+  width: 152px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.wallet-page .image3 {
+  width: 10px;
+  height: 19px;
+  position: absolute;
+  right: 31px;
+  bottom: 333px;
+  object-fit: cover;
+}
+.wallet-page .image4 {
+  width: 10px;
+  height: 19px;
+  position: absolute;
+  right: 31px;
+  bottom: 237px;
+  object-fit: cover;
+}
+.wallet-page .image5 {
+  width: 10px;
+  height: 19px;
+  position: absolute;
+  right: 31px;
+  bottom: 137px;
+  object-fit: cover;
+}
+.wallet-page .b-kash-icon-logo-wine-2-1 {
+  width: 110px;
+  height: 87px;
+  position: absolute;
+  left: 6px;
+  top: 546px;
+  overflow: hidden;
+}
+.wallet-page .group {
+  width: 47.03%;
+  height: 66.67%;
+  position: absolute;
+  right: 26.48%;
+  left: 26.48%;
+  bottom: 16.67%;
+  top: 16.67%;
+  overflow: visible;
+}
+.wallet-page .nagad-vertical-logo-wine-1 {
+  width: 122px;
+  height: 80px;
+  position: absolute;
+  left: -2px;
+  top: 653px;
+  overflow: hidden;
+}
+.wallet-page .path-20 {
+  width: 10.97%;
+  height: 19.02%;
+  position: absolute;
+  right: 54.83%;
+  left: 34.21%;
+  bottom: 22.01%;
+  top: 58.97%;
+  overflow: visible;
+}
+.wallet-page .path-22 {
+  width: 20.66%;
+  height: 19.34%;
+  position: absolute;
+  right: 34.24%;
+  left: 45.1%;
+  bottom: 22.01%;
+  top: 58.65%;
+  overflow: visible;
+}
+.wallet-page .path-24 {
+  width: 1.89%;
+  height: 2.46%;
+  position: absolute;
+  right: 63.91%;
+  left: 34.21%;
+  bottom: 16.83%;
+  top: 80.72%;
+  overflow: visible;
+}
+.wallet-page .polygon-26 {
+  width: 0.68%;
+  height: 2.46%;
+  position: absolute;
+  right: 63.3%;
+  left: 36.02%;
+  bottom: 16.83%;
+  top: 80.72%;
+  overflow: visible;
+}
+.wallet-page .path-28 {
+  width: 1.89%;
+  height: 2.46%;
+  position: absolute;
+  right: 61.45%;
+  left: 36.66%;
+  bottom: 16.83%;
+  top: 80.72%;
+  overflow: visible;
+}
+.wallet-page .path-30 {
+  width: 1.96%;
+  height: 3.58%;
+  position: absolute;
+  right: 58.85%;
+  left: 39.19%;
+  bottom: 16.83%;
+  top: 79.59%;
+  overflow: visible;
+}
+.wallet-page .path-32 {
+  width: 1.71%;
+  height: 2.4%;
+  position: absolute;
+  right: 58.64%;
+  left: 39.65%;
+  bottom: 16.88%;
+  top: 80.72%;
+  overflow: visible;
+}
+.wallet-page .path-34 {
+  width: 1.85%;
+  height: 2.4%;
+  position: absolute;
+  right: 56.82%;
+  left: 41.33%;
+  bottom: 16.88%;
+  top: 80.72%;
+  overflow: visible;
+}
+.wallet-page .polygon-36 {
+  width: 0.64%;
+  height: 2.46%;
+  position: absolute;
+  right: 56.25%;
+  left: 43.11%;
+  bottom: 16.83%;
+  top: 80.72%;
+  overflow: visible;
+}
+.wallet-page .path-38 {
+  width: 0.96%;
+  height: 2.62%;
+  position: absolute;
+  right: 55.32%;
+  left: 43.71%;
+  bottom: 16.67%;
+  top: 80.72%;
+  overflow: visible;
+}
+.wallet-page .path-40 {
+  width: 1.42%;
+  height: 2.4%;
+  position: absolute;
+  right: 54.01%;
+  left: 44.57%;
+  bottom: 16.88%;
+  top: 80.72%;
+  overflow: visible;
+}
+.wallet-page .path-42 {
+  width: 1.67%;
+  height: 2.51%;
+  position: absolute;
+  right: 52.44%;
+  left: 45.89%;
+  bottom: 16.77%;
+  top: 80.72%;
+  overflow: visible;
+}
+.wallet-page .path-44 {
+  width: 1.96%;
+  height: 3.58%;
+  position: absolute;
+  right: 49.84%;
+  left: 48.2%;
+  bottom: 16.83%;
+  top: 79.59%;
+  overflow: visible;
+}
+.wallet-page .path-46 {
+  width: 1.89%;
+  height: 2.46%;
+  position: absolute;
+  right: 49.41%;
+  left: 48.7%;
+  bottom: 16.83%;
+  top: 80.72%;
+  overflow: visible;
+}
+.wallet-page .path-48 {
+  width: 1.96%;
+  height: 3.58%;
+  position: absolute;
+  right: 47.49%;
+  left: 50.55%;
+  bottom: 16.83%;
+  top: 79.59%;
+  overflow: visible;
+}
+.wallet-page .path-50 {
+  width: 2.03%;
+  height: 2.51%;
+  position: absolute;
+  right: 46.92%;
+  left: 51.05%;
+  bottom: 16.77%;
+  top: 80.72%;
+  overflow: visible;
+}
+.wallet-page .path-52 {
+  width: 1.6%;
+  height: 3.26%;
+  position: absolute;
+  right: 45.39%;
+  left: 53.01%;
+  bottom: 16.93%;
+  top: 79.81%;
+  overflow: visible;
+}
+.wallet-page .polygon-54 {
+  width: 0.64%;
+  height: 2.46%;
+  position: absolute;
+  right: 44.82%;
+  left: 54.54%;
+  bottom: 16.83%;
+  top: 80.72%;
+  overflow: visible;
+}
+.wallet-page .path-56 {
+  width: 1.96%;
+  height: 2.4%;
+  position: absolute;
+  right: 42.9%;
+  left: 55.15%;
+  bottom: 16.88%;
+  top: 80.72%;
+  overflow: visible;
+}
+.wallet-page .path-58 {
+  width: 0.82%;
+  height: 2.46%;
+  position: absolute;
+  right: 41.26%;
+  left: 57.92%;
+  bottom: 16.83%;
+  top: 80.72%;
+  overflow: visible;
+}
+.wallet-page .path-60 {
+  width: 1.96%;
+  height: 2.4%;
+  position: absolute;
+  right: 39.48%;
+  left: 58.56%;
+  bottom: 16.88%;
+  top: 80.72%;
+  overflow: visible;
+}
+.wallet-page .path-62 {
+  width: 1.67%;
+  height: 2.4%;
+  position: absolute;
+  right: 37.84%;
+  left: 60.49%;
+  bottom: 16.88%;
+  top: 80.72%;
+  overflow: visible;
+}
+.wallet-page .path-64 {
+  width: 0.96%;
+  height: 2.62%;
+  position: absolute;
+  right: 36.98%;
+  left: 62.05%;
+  bottom: 16.67%;
+  top: 80.72%;
+  overflow: visible;
+}
+.wallet-page .path-66 {
+  width: 1.42%;
+  height: 2.51%;
+  position: absolute;
+  right: 35.88%;
+  left: 62.7%;
+  bottom: 16.77%;
+  top: 80.72%;
+  overflow: visible;
+}
+.wallet-page .path-68 {
+  width: 1.67%;
+  height: 2.4%;
+  position: absolute;
+  right: 34.21%;
+  left: 64.12%;
+  bottom: 16.88%;
+  top: 80.72%;
+  overflow: visible;
+}
+.wallet-page .rect-70 {
+  width: 31.55%;
+  height: 66.61%;
+  position: absolute;
+  right: 34.24%;
+  left: 34.21%;
+  bottom: 16.72%;
+  top: 16.67%;
+  overflow: visible;
+}
+.wallet-page .g-134 {
+  width: 26.42%;
+  height: 38.57%;
+  position: absolute;
+  right: 36.77%;
+  left: 36.81%;
+  bottom: 44.71%;
+  top: 16.72%;
+  overflow: visible;
+}
+.wallet-page .background7 {
+  background: #18191a;
+  border-radius: 30px;
+  border-style: solid;
+  border-color: #1f2633;
+  border-width: 1px;
+  width: 486px;
+  height: 113px;
+  position: absolute;
+  right: -29px;
+  bottom: -1px;
+  box-shadow: 0px -10px 10px 0px rgba(0, 0, 0, 0.25);
+}
+.wallet-page .groups {
+  background: rgba(0, 0, 0, 0);
+  width: 103px;
+  height: 87px;
+  position: absolute;
+  right: -6px;
+  bottom: 10px;
+  box-shadow: 0px -10px 10px 0px rgba(0, 0, 0, 0.25);
+}
+.wallet-page .profile {
+  color: #6b6c71;
+  text-align: left;
+  font-family: "Inter-Light", sans-serif;
+  font-size: 15.5px;
+  font-weight: 300;
+  position: absolute;
+  right: 27px;
+  bottom: 18px;
+  width: 47px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.wallet-page .image6 {
+  width: 22px;
+  height: 21px;
+  position: absolute;
+  right: 40px;
+  bottom: 47px;
+  object-fit: cover;
+}
+.wallet-page .groups2 {
+  background: rgba(0, 0, 0, 0);
+  width: 109px;
+  height: 99px;
+  position: absolute;
+  right: 100px;
+  bottom: 5px;
+  box-shadow: 0px -10px 10px 0px rgba(0, 0, 0, 0.25);
+}
+.wallet-page .trips {
+  color: #74767c;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 15.399999618530273px;
+  font-weight: 400;
+  position: absolute;
+  right: 36px;
+  bottom: 22px;
+  width: 38px;
+  height: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.wallet-page .image7 {
+  width: 21px;
+  height: 20px;
+  position: absolute;
+  right: 45px;
+  bottom: 53px;
+  object-fit: cover;
+}
+.wallet-page .groups3 {
+  background: rgba(0, 0, 0, 0);
+  width: 112px;
+  height: 117px;
+  position: absolute;
+  right: 211px;
+  bottom: 3px;
+  box-shadow: 0px -10px 10px 0px rgba(0, 0, 0, 0.25);
+}
+.wallet-page .wallet2 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 15.899999618530273px;
+  font-weight: 400;
+  position: absolute;
+  right: 29px;
+  bottom: 27px;
+  width: 47px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.wallet-page .image8 {
+  background: #ffffff;
+  width: 23px;
+  height: 20px;
+  position: absolute;
+  right: 42px;
+  bottom: 53px;
+}
+.wallet-page .groups4 {
+  background: rgba(0, 0, 0, 0);
+  width: 110px;
+  height: 122px;
+  position: absolute;
+  right: 327px;
+  bottom: -1px;
+  box-shadow: 0px -10px 10px 0px rgba(0, 0, 0, 0.25);
+}
+.wallet-page .home {
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 14.800000190734863px;
+  font-weight: 400;
+  position: absolute;
+  right: 32px;
+  bottom: 30px;
+  width: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.wallet-page .image9 {
+  width: 23px;
+  height: 25px;
+  position: absolute;
+  right: 43px;
+  bottom: 58px;
+  object-fit: cover;
+}

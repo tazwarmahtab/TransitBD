@@ -1,0 +1,444 @@
+.profile-page,
+.profile-page * {
+  box-sizing: border-box;
+}
+.profile-page {
+  background: #ffffff;
+  border-radius: 20px;
+  height: 932px;
+  position: relative;
+  overflow: hidden;
+}
+.profile-page .background {
+  background: #18191a;
+  border-radius: 30px;
+  border-style: solid;
+  border-color: #1f2633;
+  border-width: 1px;
+  width: 486px;
+  height: 113px;
+  position: absolute;
+  right: -29px;
+  bottom: -1px;
+}
+.profile-page .iryna-avocado {
+  color: #000000;
+  text-align: center;
+  font-family: "DarkerGrotesque-Bold", sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  position: absolute;
+  left: 101px;
+  top: 224px;
+  width: 227px;
+  height: 44px;
+}
+.profile-page .groups {
+  background: rgba(0, 0, 0, 0);
+  width: 103px;
+  height: 87px;
+  position: absolute;
+  right: -6px;
+  bottom: 10px;
+}
+.profile-page .profile {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Light", sans-serif;
+  font-size: 15.5px;
+  font-weight: 300;
+  position: absolute;
+  right: 27px;
+  bottom: 18px;
+  width: 47px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.profile-page .image {
+  width: 22px;
+  height: 21px;
+  position: absolute;
+  right: 40px;
+  bottom: 47px;
+  object-fit: cover;
+}
+.profile-page .groups2 {
+  background: rgba(0, 0, 0, 0);
+  width: 109px;
+  height: 99px;
+  position: absolute;
+  right: 100px;
+  bottom: 5px;
+}
+.profile-page .trips {
+  color: #74767c;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 15.399999618530273px;
+  font-weight: 400;
+  position: absolute;
+  right: 36px;
+  bottom: 22px;
+  width: 38px;
+  height: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.profile-page .image2 {
+  width: 21px;
+  height: 20px;
+  position: absolute;
+  right: 45px;
+  bottom: 53px;
+  object-fit: cover;
+}
+.profile-page .groups3 {
+  background: rgba(0, 0, 0, 0);
+  width: 112px;
+  height: 117px;
+  position: absolute;
+  right: 211px;
+  bottom: 3px;
+}
+.profile-page .wallet {
+  color: #969696;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 15.899999618530273px;
+  font-weight: 400;
+  position: absolute;
+  right: 29px;
+  bottom: 27px;
+  width: 47px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.profile-page .image3 {
+  background: #969696;
+  width: 23px;
+  height: 20px;
+  position: absolute;
+  right: 42px;
+  bottom: 53px;
+}
+.profile-page .groups4 {
+  background: rgba(0, 0, 0, 0);
+  width: 110px;
+  height: 122px;
+  position: absolute;
+  right: 327px;
+  bottom: -1px;
+}
+.profile-page .home {
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 14.800000190734863px;
+  font-weight: 400;
+  position: absolute;
+  right: 32px;
+  bottom: 30px;
+  width: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.profile-page .image4 {
+  width: 23px;
+  height: 25px;
+  position: absolute;
+  right: 43px;
+  bottom: 58px;
+  object-fit: cover;
+}
+.profile-page .krfi-harlre-r {
+  color: #ebebeb;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 13.100000381469727px;
+  font-weight: 400;
+  position: absolute;
+  right: 31.33px;
+  bottom: 457px;
+  width: 74px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.profile-page .background2 {
+  background: #18191a;
+  border-radius: 25.5px;
+  border-style: solid;
+  border-color: #1f2633;
+  border-width: 1px;
+  width: 418px;
+  height: 94px;
+  position: absolute;
+  right: 5px;
+  bottom: 405px;
+  box-shadow: 0px 10px 10px 0px rgba(0, 0, 0, 0.25);
+}
+.profile-page .background3 {
+  background: #18191a;
+  border-radius: 25.5px;
+  border-style: solid;
+  border-color: #1f2633;
+  border-width: 1px;
+  width: 418px;
+  height: 94px;
+  position: absolute;
+  right: 5px;
+  bottom: 309px;
+  box-shadow: 0px 10px 10px 0px rgba(0, 0, 0, 0.25);
+}
+.profile-page .image5 {
+  width: 24px;
+  height: 30px;
+  position: absolute;
+  right: 363px;
+  bottom: 341px;
+  object-fit: cover;
+}
+.profile-page .background4 {
+  background: #18191a;
+  border-radius: 25.5px;
+  border-style: solid;
+  border-color: #1f2633;
+  border-width: 1px;
+  width: 418px;
+  height: 94px;
+  position: absolute;
+  right: 5px;
+  bottom: 213px;
+  box-shadow: 0px 10px 10px 0px rgba(0, 0, 0, 0.25);
+}
+.profile-page .image6 {
+  width: 28px;
+  height: 29px;
+  position: absolute;
+  right: 359px;
+  bottom: 246px;
+  object-fit: cover;
+}
+.profile-page .background5 {
+  background: #18191a;
+  border-radius: 25.5px;
+  border-style: solid;
+  border-color: #1f2633;
+  border-width: 1px;
+  width: 418px;
+  height: 94px;
+  position: absolute;
+  right: 5px;
+  bottom: 501px;
+  box-shadow: 0px 10px 10px 0px rgba(0, 0, 0, 0.25);
+}
+.profile-page .background6 {
+  background: #18191a;
+  border-radius: 25.5px;
+  border-style: solid;
+  border-color: #1f2633;
+  border-width: 1px;
+  width: 115px;
+  height: 69px;
+  position: absolute;
+  right: 11px;
+  bottom: 831px;
+  box-shadow: 0px 10px 10px 0px rgba(0, 0, 0, 0.25);
+}
+.profile-page .b-kash {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Light", sans-serif;
+  font-size: 15px;
+  font-weight: 300;
+  position: absolute;
+  right: 243px;
+  bottom: 539px;
+  width: 93px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.profile-page .b-kash2 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Light", sans-serif;
+  font-size: 15px;
+  font-weight: 300;
+  position: absolute;
+  right: 30px;
+  bottom: 848px;
+  width: 77px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.profile-page .b-kash3 {
+  color: #82909b;
+  text-align: left;
+  font-family: "Inter-Light", sans-serif;
+  font-size: 32px;
+  font-weight: 300;
+  position: absolute;
+  right: 365px;
+  bottom: 529px;
+  width: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.profile-page .b-kash4 {
+  color: #18191a;
+  text-align: left;
+  font-family: "Inter-Light", sans-serif;
+  font-size: 15px;
+  font-weight: 300;
+  position: absolute;
+  right: 131px;
+  bottom: 639px;
+  width: 168px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.profile-page .nagad {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  right: 202px;
+  bottom: 440px;
+  width: 134px;
+  height: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.profile-page .nagad2 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  right: 202px;
+  bottom: 344px;
+  width: 134px;
+  height: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.profile-page .nagad3 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Inter-Regular", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  position: absolute;
+  right: 202px;
+  bottom: 248px;
+  width: 134px;
+  height: 21px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+.profile-page .image7 {
+  width: 10px;
+  height: 19px;
+  position: absolute;
+  right: 31px;
+  bottom: 538px;
+  object-fit: cover;
+}
+.profile-page .image8 {
+  width: 10px;
+  height: 19px;
+  position: absolute;
+  right: 31px;
+  bottom: 443px;
+  object-fit: cover;
+}
+.profile-page .image9 {
+  width: 10px;
+  height: 19px;
+  position: absolute;
+  right: 31px;
+  bottom: 347px;
+  object-fit: cover;
+}
+.profile-page .image10 {
+  width: 10px;
+  height: 19px;
+  position: absolute;
+  right: 31px;
+  bottom: 251px;
+  object-fit: cover;
+}
+.profile-page .group-33937 {
+  position: absolute;
+  inset: 0;
+}
+.profile-page .group-33873 {
+  width: 147px;
+  height: 147px;
+  position: static;
+}
+.profile-page .ellipse-36 {
+  border-radius: 50%;
+  border-style: solid;
+  border-color: #ffffff;
+  border-width: 3px;
+  width: 147px;
+  height: 147px;
+  position: absolute;
+  left: 141px;
+  top: 77px;
+  object-fit: cover;
+}
+.profile-page .image11 {
+  width: 32px;
+  height: 24px;
+  position: absolute;
+  right: 359px;
+  bottom: 440px;
+  object-fit: cover;
+}
+.profile-page .frame {
+  background: #b90c0c;
+  border-radius: 40px;
+  border-style: solid;
+  border-color: rgba(207, 207, 207, 0.7);
+  border-width: 2px;
+  padding: 10px 10px 10px 16px;
+  display: flex;
+  flex-direction: row;
+  gap: 273px;
+  align-items: center;
+  justify-content: center;
+  width: 388px;
+  height: 55px;
+  position: absolute;
+  left: 25px;
+  top: 742px;
+  box-shadow: 0px 10px 10px 0px rgba(0, 0, 0, 0.25);
+}
+.profile-page .log-out {
+  color: #ffffff;
+  text-align: left;
+  font-family: "DarkerGrotesque-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+}

@@ -1,0 +1,174 @@
+/* src/Onboarding/Onboarding.css */
+
+.onboarding-screen {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+  background-color: #0D1B2A; /* Default dark background from mockups */
+  color: #FFFFFF;
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: center;
+  position: relative; /* For absolute positioning of skip/footer */
+  overflow: hidden; /* Prevent accidental scroll */
+}
+
+/* Specific styling for the very first onboarding screen */
+.initial-screen {
+  /* TODO: Add background image from mockup (bus photo) */
+  /* background-image: url('/path/to/onboarding-bus-bg.jpg'); */
+  background-size: cover;
+  background-position: center;
+  justify-content: center; /* Center main content vertically */
+}
+
+.onboarding-header {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 10;
+}
+
+.skip-button {
+  background-color: rgba(255, 255, 255, 0.2); /* Semi-transparent */
+  color: #FFFFFF;
+  padding: 8px 15px;
+  border-radius: 15px;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Initial Screen Specific Content */
+.initial-screen-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-grow: 1; /* Takes up space pushing footer down if not absolutely positioned */
+}
+
+.app-logo-large {
+  font-size: 80px; /* Large T logo */
+  font-weight: 900;
+  color: #FFFFFF;
+  margin-bottom: 10px;
+  /* If using an image: 
+  img.app-logo-large-img {
+    width: 80px; 
+    height: auto; 
+    margin-bottom: 10px;
+  }
+  */
+}
+
+.app-title-main {
+  font-size: 36px;
+  font-weight: 800; /* Extra-Bold */
+  color: #FFFFFF;
+  margin-bottom: 8px;
+}
+
+.app-subtitle-main {
+  font-size: 18px;
+  font-weight: 600; /* Semi-bold */
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 280px;
+  line-height: 1.4;
+}
+
+/* Common Footer for Onboarding Screens */
+.onboarding-footer {
+  position: absolute;
+  bottom: 30px;
+  left: 20px;
+  right: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 10;
+}
+
+.dot-indicators {
+  display: flex;
+  gap: 8px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.4);
+  transition: background-color 0.3s ease;
+}
+
+.dot.active {
+  background-color: #FFFFFF;
+}
+
+.next-button, .get-started-button {
+  background-color: #FFFFFF;
+  color: #0D1B2A; /* Dark text on white button */
+  padding: 10px 25px;
+  border-radius: 20px;
+  font-size: 16px;
+  font-weight: 700; /* Bold */
+  border: none;
+  cursor: pointer;
+}
+
+/* Styles for Onboarding 1 & 2 (content area) */
+.onboarding-content-area {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* Vertically center the card and text */
+    align-items: center;
+    padding-bottom: 80px; /* Space above footer */
+}
+
+.onboarding-card-image {
+    width: 100%;
+    max-width: 300px; /* Adjust as per mockup card size */
+    height: auto;
+    margin-bottom: 30px;
+    border-radius: 12px; /* If the image itself should have rounded corners */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.onboarding-text-content h2 {
+    font-size: 26px;
+    font-weight: 800;
+    color: #FFFFFF;
+    margin-bottom: 15px;
+}
+
+.onboarding-text-content p {
+    font-size: 16px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.6;
+    max-width: 320px;
+}
+
+/* Back button for Onboarding 1 & 2 */
+.onboarding-header .back-button-onboarding {
+    position: absolute;
+    top: 20px; /* Same as skip button */
+    left: 20px;
+    background: none;
+    border: none;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    z-index: 10;
+}
+
+.onboarding-header .back-button-onboarding .icon-placeholder {
+    margin-right: 5px; /* Space between icon and text */
+}

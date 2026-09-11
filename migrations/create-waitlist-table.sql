@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS "waitlist" (
+  "id" SERIAL PRIMARY KEY,
+  "name" TEXT NOT NULL,
+  "email" TEXT NOT NULL UNIQUE,
+  "phone" TEXT NOT NULL,
+  "language" TEXT NOT NULL DEFAULT 'en',
+  "created_at" TIMESTAMP WITH TIME ZONE NOT NULL DEFAULT NOW()
+);
