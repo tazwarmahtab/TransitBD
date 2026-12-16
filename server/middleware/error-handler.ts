@@ -60,7 +60,7 @@ export const errorHandler = (
       400,
       'VALIDATION_ERROR',
       'Validation failed',
-      err.errors
+      err.issues
     ));
   }
 

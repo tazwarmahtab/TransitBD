@@ -24,7 +24,7 @@ router.post("/", async (req, res) => {
     res.status(201).json({ success: true, message: "Successfully joined the waitlist" });
   } catch (error) {
     if (error instanceof z.ZodError) {
-      return res.status(400).json({ error: error.errors });
+      return res.status(400).json({ error: error.issues });
     }
     console.error("Waitlist error:", error);
     res.status(500).json({ error: "Failed to join waitlist" });

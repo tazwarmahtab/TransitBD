@@ -5,7 +5,7 @@ import { z } from 'zod';
 dotenv.config();
 
 // Helper to make fields required in production
-const requiredInProduction = (schema: z.ZodType) => 
+const requiredInProduction = <T extends z.ZodType>(schema: T) => 
   process.env.NODE_ENV === 'production' 
     ? schema 
     : schema.optional();
@@ -13,7 +13,7 @@ const requiredInProduction = (schema: z.ZodType) =>
 const envSchema = z.object({
   // Server
   NODE_ENV: z.enum(['development', 'production', 'test']).default('development'),
-  PORT: z.string().transform(Number).default('5000'),
+  PORT: z.string().transform(Number).prefault('5000'),
   
   // Database
   DATABASE_URL: z.string(),
@@ -42,7 +42,7 @@ const envSchema = z.object({
   BKASH_PASSWORD: requiredInProduction(z.string()),
   BKASH_APP_KEY: requiredInProduction(z.string()),
   BKASH_APP_SECRET: requiredInProduction(z.string()),
-  BKASH_SANDBOX_MODE: z.string().transform(val => val === 'true').default('true'), // Parse string 'true'/'false' to boolean
+  BKASH_SANDBOX_MODE: z.string().transform(val => val === 'true').prefault('true'), // Parse string 'true'/'false' to boolean
   
   // Map Services
   GOOGLE_MAPS_API_KEY: requiredInProduction(z.string()),
@@ -56,15 +56,15 @@ function validateEnv(): Env {
     return env;
   } catch (error) {
     if (error instanceof z.ZodError) {
-      const missingVars = error.errors
-        .filter(err => err.code === 'invalid_type' && err.received === 'undefined')
+      const missingVars = error.issues
+        .filter(err => err.code === 'invalid_type')
         .map(err => err.path.join('.'));
         
       if (missingVars.length > 0) {
         console.error('Missing required environment variables:', missingVars);
       }
       
-      console.error('Environment validation errors:', JSON.stringify(error.errors, null, 2));
+      console.error('Environment validation errors:', JSON.stringify(error.issues, null, 2));
     } else {
       console.error('Failed to validate environment:', error);
     }

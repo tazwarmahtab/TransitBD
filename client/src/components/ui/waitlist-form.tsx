@@ -31,7 +31,7 @@ const waitlistFormSchema = z.object({
     message: "Phone number must be at least 7 digits.",
   }),
   language: z.enum(["en", "bn"], {
-    required_error: "Please select a preferred language.",
+    error: "Please select a preferred language.",
   }),
 });
 
